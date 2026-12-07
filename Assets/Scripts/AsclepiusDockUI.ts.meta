@@ -1,0 +1,78 @@
+- !<AssetImportMetadata/28cd6cef-8116-42c4-905b-d5c10ef82422>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> e8b5c096-15ac-438d-aaa6-0be680701dc8
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> e8b5c096-15ac-438d-aaa6-0be680701dc8
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 474b533f-6c88-49fd-96f4-30df19c9f446
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/474b533f-6c88-49fd-96f4-30df19c9f446>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 8792d66e-f02e-4954-93aa-f0512a74dfd4
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    aedIcon: false
+    buttonSizeCm: false
+    fasterIcon: false
+    gapCm: false
+    pauseIcon: false
+    resumeIcon: false
+    slowerIcon: false
+    stopIcon: false
+    switchIcon: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - pauseIcon: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      resumeIcon: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      aedIcon: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      switchIcon: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      stopIcon: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      slowerIcon: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      fasterIcon: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      buttonSizeCm: !<float> 6.000000
+      gapCm: 1.500000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">AsclepiusDockUI – control dock</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - '// @input Asset.Texture pauseIcon {"hint":"Pause icon"}'
+    - '// @input Asset.Texture resumeIcon {"hint":"Resume (play) icon"}'
+    - '// @input Asset.Texture aedIcon {"hint":"AED icon"}'
+    - '// @input Asset.Texture switchIcon {"hint":"Switch rescuers icon"}'
+    - '// @input Asset.Texture stopIcon {"hint":"Stop icon"}'
+    - '// @input Asset.Texture slowerIcon {"hint":"Slower icon"}'
+    - '// @input Asset.Texture fasterIcon {"hint":"Faster icon"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input float buttonSizeCm = 6 {"hint":"Button size in cm (brief: about 6 cm)", "widget":"slider", "min":4, "max":9, "step":0.5}'
+    - '// @input float gapCm = 1.5 {"hint":"Gap between buttons in cm", "widget":"slider", "min":0.5, "max":4, "step":0.25}'
+    - '// @ui {"widget":"group_end"}'

@@ -1,0 +1,66 @@
+- !<AssetImportMetadata/f51624c2-ce6d-43cc-945f-e34e62f224f2>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> e612442d-ac3a-4741-addf-eef1dda046ee
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> e612442d-ac3a-4741-addf-eef1dda046ee
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> df0f5226-14bf-414d-a021-c8b2ec7256d8
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/df0f5226-14bf-414d-a021-c8b2ec7256d8>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 447f6924-f678-4583-90ba-4d2d37784be2
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    chimeTrack: false
+    chimeVolume: false
+    clickEnabled: false
+    clickTrack: false
+    clickVolume: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - clickTrack: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      chimeTrack: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      clickEnabled: true
+      clickVolume: 0.800000
+      chimeVolume: 0.900000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">AsclepiusAudio – click + chime</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - '// @input Asset.AudioTrackAsset clickTrack {"hint":"Metronome click (Assets/GeneratedSFX/BeatClick.wav)"}'
+    - '// @input Asset.AudioTrackAsset chimeTrack {"hint":"Attention chime (Assets/GeneratedSFX/AlertChime.wav)"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input bool clickEnabled = true {"hint":"Play an audio click on every beat (brief: on by default)"}'
+    - '// @input float clickVolume = 0.8 {"hint":"Click volume", "widget":"slider", "min":0, "max":1, "step":0.05}'
+    - '// @input float chimeVolume = 0.9 {"hint":"Chime volume", "widget":"slider", "min":0, "max":1, "step":0.05}'
+    - '// @ui {"widget":"group_end"}'

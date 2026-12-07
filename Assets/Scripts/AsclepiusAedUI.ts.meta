@@ -1,0 +1,54 @@
+- !<AssetImportMetadata/7440997e-44a8-4c9c-bf1f-dd97713248cb>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 3fa2a9c9-e129-4f1d-b7b7-68a0138e235b
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 3fa2a9c9-e129-4f1d-b7b7-68a0138e235b
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> c7a5e8c1-bc61-4efa-af5e-7def358b1ddc
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/c7a5e8c1-bc61-4efa-af5e-7def358b1ddc>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 9a42d05f-6be7-4783-ae21-df5a86042f72
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cardSize: false
+    padColor: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - cardSize: !<Vec2> {x: 30.000000, y: 20.000000}
+      padColor: !<Vec4> {x: 1.000000, y: 0.850000, z: 0.400000, w: 1.000000}
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">AsclepiusAedUI – AED step cards</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input vec2 cardSize = "{30,20}" {"hint":"Card size in cm (brief: 30 x 20 cm)"}'
+    - '// @input vec4 padColor = "{1,0.788,0.42,1}" {"hint":"Pad colour in the pad-position picture", "widget":"color"}'
+    - '// @ui {"widget":"group_end"}'

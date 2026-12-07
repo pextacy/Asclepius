@@ -1,0 +1,9 @@
+{
+  "name": "asclepius-core",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.ts",
+    "sync:lens": "mkdir -p Assets/Scripts/Core && cp src/*.ts Assets/Scripts/Core/"
+  }
+}

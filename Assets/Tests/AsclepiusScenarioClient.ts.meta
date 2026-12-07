@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/c5a68925-4340-4d19-9dcc-6e54019445a2>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 229cdb74-cb79-4612-b7e3-18f056e08934
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 229cdb74-cb79-4612-b7e3-18f056e08934
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 5383ec0f-c28a-43d9-9769-d9aba847b548
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/5383ec0f-c28a-43d9-9769-d9aba847b548>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: b482bd59-45d2-4634-ba25-386652c5c869
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    only: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - only: ""
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input string only {"hint":"Comma-separated scenario ids to run; empty = all"}'

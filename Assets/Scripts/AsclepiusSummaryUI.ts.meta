@@ -1,0 +1,51 @@
+- !<AssetImportMetadata/97cdcd0a-3660-44e6-8f47-e3017d7681d5>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 1a4f08a3-5ded-4535-a131-6c0e43f3c93c
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 1a4f08a3-5ded-4535-a131-6c0e43f3c93c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> ed9edd8b-d089-436d-b7d4-d6e12722ee0e
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/ed9edd8b-d089-436d-b7d4-d6e12722ee0e>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 3784ef4e-5d39-48b4-86cf-d6094b898941
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cardSize: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - cardSize: !<Vec2> {x: 30.000000, y: 24.000000}
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">AsclepiusSummaryUI – training summary</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input vec2 cardSize = "{30,24}" {"hint":"Card size in cm"}'
+    - '// @ui {"widget":"group_end"}'

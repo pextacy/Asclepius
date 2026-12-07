@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/4df31171-e722-4f45-abfa-25ed132710af>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 0a0a5b33-d5bc-41c8-805a-4b83d3877a71
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 0a0a5b33-d5bc-41c8-805a-4b83d3877a71
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 5209ba72-388a-4024-9d8b-9b10876faa1a
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/5209ba72-388a-4024-9d8b-9b10876faa1a>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: d0bf2d4a-6ea5-47c3-ba97-0f3b4d5f9d6e
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    chestTarget: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - chestTarget: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input AssignableType_1 chestTarget {"hint":"Pinchable manikin chest"}'

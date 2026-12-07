@@ -1,0 +1,66 @@
+- !<AssetImportMetadata/97e927ef-76e3-489e-af38-e122b77295cd>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 345dc72e-fea8-4919-845d-235c733b6fc7
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 345dc72e-fea8-4919-845d-235c733b6fc7
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 5ba0ef8c-d11d-403d-abfc-787064b664c3
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/5ba0ef8c-d11d-403d-abfc-787064b664c3>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 033e9911-ee7d-4601-bae9-00a106343b4c
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    activeColor: false
+    handSizeCm: false
+    handTexture: false
+    pulseScale: false
+    ringDiameterCm: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - handTexture: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      handSizeCm: !<float> 11.000000
+      ringDiameterCm: !<float> 25.000000
+      activeColor: !<Vec4> {x: 0.750000, y: 0.950000, z: 1.000000, w: 1.000000}
+      pulseScale: 1.160000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">AsclepiusChestOverlayUI – hands outline + compression dial</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - '// @input Asset.Texture handTexture {"hint":"Hand outline texture (Assets/Icons/back_hand.png)"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input float handSizeCm = 11 {"hint":"Width of each hand outline in cm (two hands ≈ 18 × 12 cm)", "widget":"slider", "min":6, "max":14, "step":0.5}'
+    - '// @input float ringDiameterCm = 25 {"hint":"Dial diameter in cm", "widget":"slider", "min":15, "max":40, "step":1}'
+    - '// @input vec4 activeColor = "{0.486,0.961,0.769,1}" {"hint":"Lit tick / hand colour while running", "widget":"color"}'
+    - '// @input float pulseScale = 1.6 {"hint":"How much the newest tick grows on its beat", "widget":"slider", "min":1, "max":2, "step":0.05}'
+    - '// @ui {"widget":"group_end"}'

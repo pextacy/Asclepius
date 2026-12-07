@@ -1,0 +1,54 @@
+- !<AssetImportMetadata/560804e2-dc94-4610-8f2c-e955d1347eee>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 6068d84d-fd01-4b60-b539-4b72c5274ffd
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 6068d84d-fd01-4b60-b539-4b72c5274ffd
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 407becde-8833-4916-b6af-8dc8e2fc9cd7
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/407becde-8833-4916-b6af-8dc8e2fc9cd7>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: bab8a512-a39e-4c76-a044-241dc995be61
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cardSize: false
+    showTrainingTag: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - cardSize: !<Vec2> {x: 30.000000, y: 18.000000}
+      showTrainingTag: true
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">AsclepiusStartCardUI – call card + mode card</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input vec2 cardSize = "{30,18}" {"hint":"Card size in cm (brief: about 30 x 18 cm)"}'
+    - "// @input bool showTrainingTag = true {\"hint\":\"Show the 'TRAINING — not a medical device' tag\"}"
+    - '// @ui {"widget":"group_end"}'

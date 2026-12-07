@@ -1,0 +1,54 @@
+- !<AssetImportMetadata/901f2a89-af2e-4ab4-a54e-92774ad8a7f5>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 9ddb2a44-f920-40a4-985f-cf2b609393a7
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 9ddb2a44-f920-40a4-985f-cf2b609393a7
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 8b8ba3ea-c706-4a70-a7b5-927e5009db00
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/8b8ba3ea-c706-4a70-a7b5-927e5009db00>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: d6dc1561-ebe7-4801-b499-aaf18a7b0da7
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    counterTextSize: false
+    faceUser: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - counterTextSize: !<float> 360.000000
+      faceUser: true
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">AsclepiusChestHudUI – counter, timer, badge, cards</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input float counterTextSize = 1000 {"hint":"Counter font size (brief: numerals about 10 cm tall)", "widget":"slider", "min":200, "max":1400, "step":20}'
+    - '// @input bool faceUser = true {"hint":"Turn the HUD toward the user every frame"}'
+    - '// @ui {"widget":"group_end"}'

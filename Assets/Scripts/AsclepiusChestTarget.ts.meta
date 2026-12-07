@@ -1,0 +1,54 @@
+- !<AssetImportMetadata/7103d879-a341-4045-aa62-d5f48a1b1740>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> cae35ca7-6f2a-4e43-bafc-550a0d6aedca
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> cae35ca7-6f2a-4e43-bafc-550a0d6aedca
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 9fca7754-f904-4f5d-936e-cfb3eedbb5f2
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/9fca7754-f904-4f5d-936e-cfb3eedbb5f2>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 5109dc42-acc9-485d-bb5c-4e9cf796ab83
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    chestAreaCm: false
+    debugCollider: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - chestAreaCm: !<Vec3> {x: 36.000000, y: 6.000000, z: 30.000000}
+      debugCollider: false
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">AsclepiusChestTarget – pinch the chest</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input vec3 chestAreaCm = "{36,6,30}" {"hint":"Pinchable chest area in cm (local X along the body, Y up, Z across)"}'
+    - '// @input bool debugCollider {"hint":"Draw the chest collider for debugging"}'
+    - '// @ui {"widget":"group_end"}'
